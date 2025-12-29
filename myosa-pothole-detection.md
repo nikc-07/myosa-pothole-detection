@@ -61,6 +61,13 @@ The system detects abnormal vertical vibrations when a vehicle passes over a pot
 
 ### **Videos**
 
+<ins>The videos are made locally available.</ins> But due to GitHub preview size limitations, the demo videos may not play directly in the browser.
+Please download the MP4 files to view the complete demonstration.
+
+- [Download system-intro.mp4](./system_intro.mp4)
+- [Download working-and-usage.mp4](./working-and-usage.mp4)
+- [Download pitstop-demo.mp4](./pitstop-demo.mp4)
+
 <video controls width="100%">
   <source src="/system-intro.mp4" type="video/mp4">
 </video>
