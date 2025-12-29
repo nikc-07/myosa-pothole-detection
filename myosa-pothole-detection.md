@@ -14,6 +14,9 @@ tags:
   - road-safety
   - myosa
 ---
+<p align="center">
+  <img src="/pitstop-cover.jpg" width="800"><br/>
+</p>
 
 > An affordable system to identify pothole-affected road segments for timely road maintenance.
 
@@ -52,7 +55,7 @@ The system detects abnormal vertical vibrations when a vehicle passes over a pot
 </p>
 
 <p align="center">
-  <img src="/bike-testing.jpg" width="800"><br/>
+  <img src="/bike-testing.jpeg" width="800"><br/>
   <i>Testing the system developed using MYOSA kit</i>
 </p>
 
@@ -113,7 +116,7 @@ A buzzer is triggered to provide an audio indication of detection.
 ### **4. MYOSA BLE Data Logging**
 
 <p align="center">
-  <img src="/myosa-app-data.jpg" width="800"><br/>
+  <img src="/myosa-app-data.jpg" width="400"><br/>
   <i>Acceleration spikes visible on MYOSA app during pothole detection</i>
 </p>
 
